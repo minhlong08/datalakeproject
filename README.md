@@ -1,6 +1,6 @@
 # GitHub Data Lake - Medallion Architecture
  
-> A data engineering portfolio project - streaming Github Events into a Bronze -> Silver -> Gold pipeline, orchestrated by Airflow, transformed with PySpark + dbt, and served via Grafana + DuckDB.
+> A data engineering portfolio project (extend from uni assignment) - streaming Github Events into a Bronze -> Silver -> Gold pipeline, orchestrated by Airflow, transformed with PySpark + dbt, and served via Grafana + DuckDB.
  
 ![Architecture Overview](docs/architecture/overview_data_lake.png)
  
